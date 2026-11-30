@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-11-30 02:20:12 IST",
+  "generated_at_ist": "2026-11-30 08:07:18 IST",
   "date_ist": "2026-11-30",
   "skus": [
     "Rakhi Special Gift Hamper",
@@ -569,17 +569,17 @@
     }
   },
   "day_total_revenue": {
-    "Overall": 30891.760000000002,
-    "Online": 29409.620000000003,
-    "Online - Bengaluru": 8587.62,
-    "Online - Hyderabad": 8213.42,
-    "Offline": 1482.1399999999999,
-    "Offline - NCR": 300.0,
+    "Overall": 39559.880000000005,
+    "Online": 36183.600000000006,
+    "Online - Bengaluru": 10894.710000000001,
     "Online - Chandigarh": 127.33,
-    "Online - NCR": 10490.25,
+    "Offline": 3376.2799999999997,
+    "Offline - NCR": 300.0,
+    "Online - Hyderabad": 10425.95,
+    "Online - NCR": 12373.61,
     "Online - Chennai": 1535.1399999999999,
-    "Online - Jaipur": 455.86,
-    "Offline - Jaipur": 1182.1399999999999,
+    "Online - Jaipur": 826.86,
+    "Offline - Jaipur": 3076.2799999999997,
     "Online - Pune": 0,
     "Offline - Bengaluru": 0,
     "Offline - Chennai": 0,
