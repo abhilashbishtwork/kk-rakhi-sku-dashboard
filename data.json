@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-01 09:37:54 IST",
-  "date_ist": "2026-12-01",
+  "generated_at_ist": "2026-12-02 04:31:38 IST",
+  "date_ist": "2026-12-02",
   "skus": [
     "Rakhi Special Gift Hamper",
     "Rakhi Special Doughnut Box of 3",
@@ -446,12 +446,12 @@
       "Online - Chandigarh": 0.0,
       "Online - Pune": 0.0,
       "Offline - Bengaluru": 0,
-      "Offline - Chennai": 0,
+      "Offline - Chennai": 0.0,
       "Offline - Hyderabad": 0,
-      "Offline - NCR": 0.0,
+      "Offline - NCR": 0,
       "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
-      "Offline - Pune": 0.0
+      "Offline - Pune": 0
     },
     "Rakhi Special Doughnut Box of 3": {
       "Overall": 0.0,
@@ -465,12 +465,12 @@
       "Online - Chandigarh": 0.0,
       "Online - Pune": 0.0,
       "Offline - Bengaluru": 0,
-      "Offline - Chennai": 0,
+      "Offline - Chennai": 0.0,
       "Offline - Hyderabad": 0,
-      "Offline - NCR": 0.0,
+      "Offline - NCR": 0,
       "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
-      "Offline - Pune": 0.0
+      "Offline - Pune": 0
     },
     "Rakhi Special Doughnut Box of 6": {
       "Overall": 0.0,
@@ -484,12 +484,12 @@
       "Online - Chandigarh": 0.0,
       "Online - Pune": 0.0,
       "Offline - Bengaluru": 0,
-      "Offline - Chennai": 0,
+      "Offline - Chennai": 0.0,
       "Offline - Hyderabad": 0,
-      "Offline - NCR": 0.0,
+      "Offline - NCR": 0,
       "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
-      "Offline - Pune": 0.0
+      "Offline - Pune": 0
     },
     "Rakhi Sunshine Doughnut": {
       "Overall": 0.0,
@@ -503,12 +503,12 @@
       "Online - Chandigarh": 0.0,
       "Online - Pune": 0.0,
       "Offline - Bengaluru": 0,
-      "Offline - Chennai": 0,
+      "Offline - Chennai": 0.0,
       "Offline - Hyderabad": 0,
-      "Offline - NCR": 0.0,
+      "Offline - NCR": 0,
       "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
-      "Offline - Pune": 0.0
+      "Offline - Pune": 0
     },
     "Choco Caramel Luxe Doughnut": {
       "Overall": 0.0,
@@ -522,12 +522,12 @@
       "Online - Chandigarh": 0.0,
       "Online - Pune": 0.0,
       "Offline - Bengaluru": 0,
-      "Offline - Chennai": 0,
+      "Offline - Chennai": 0.0,
       "Offline - Hyderabad": 0,
-      "Offline - NCR": 0.0,
+      "Offline - NCR": 0,
       "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
-      "Offline - Pune": 0.0
+      "Offline - Pune": 0
     },
     "Nutty Stars Doughnut": {
       "Overall": 0.0,
@@ -541,12 +541,12 @@
       "Online - Chandigarh": 0.0,
       "Online - Pune": 0.0,
       "Offline - Bengaluru": 0,
-      "Offline - Chennai": 0,
+      "Offline - Chennai": 0.0,
       "Offline - Hyderabad": 0,
-      "Offline - NCR": 0.0,
+      "Offline - NCR": 0,
       "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
-      "Offline - Pune": 0.0
+      "Offline - Pune": 0
     },
     "Total": {
       "Overall": 0.0,
@@ -560,32 +560,32 @@
       "Online - Chandigarh": 0.0,
       "Online - Pune": 0.0,
       "Offline - Bengaluru": 0,
-      "Offline - Chennai": 0,
+      "Offline - Chennai": 0.0,
       "Offline - Hyderabad": 0,
-      "Offline - NCR": 0.0,
+      "Offline - NCR": 0,
       "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
-      "Offline - Pune": 0.0
+      "Offline - Pune": 0
     }
   },
   "day_total_revenue": {
-    "Overall": 48287.920000000006,
-    "Online": 42935.66,
-    "Online - Bengaluru": 10541.369999999999,
-    "Online - Pune": 4678.74,
-    "Online - Hyderabad": 13111.670000000002,
-    "Online - Chandigarh": 310.3,
-    "Offline": 5352.259999999999,
-    "Offline - NCR": 145.0,
-    "Online - NCR": 9106.29,
-    "Online - Chennai": 4170.42,
-    "Online - Jaipur": 1016.87,
-    "Offline - Pune": 251.36,
-    "Offline - Jaipur": 4955.9,
+    "Overall": 38951.280000000006,
+    "Online": 37336.280000000006,
+    "Online - Chandigarh": 585.0,
+    "Online - Bengaluru": 11771.95,
+    "Online - Pune": 2565.3,
+    "Online - NCR": 9469.21,
+    "Online - Hyderabad": 9856.15,
+    "Online - Chennai": 2456.67,
+    "Offline": 1615.0,
+    "Offline - Chennai": 1035.0,
+    "Online - Jaipur": 632.0,
+    "Offline - Jaipur": 580.0,
     "Offline - Bengaluru": 0,
-    "Offline - Chennai": 0,
     "Offline - Hyderabad": 0,
-    "Offline - Chandigarh": 0
+    "Offline - NCR": 0,
+    "Offline - Chandigarh": 0,
+    "Offline - Pune": 0
   },
   "notes": {
     "extra_channel_seen": false,
