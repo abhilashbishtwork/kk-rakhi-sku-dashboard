@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-19 10:25:37 IST",
+  "generated_at_ist": "2026-12-19 16:08:19 IST",
   "date_ist": "2026-12-19",
   "skus": [
     "Rakhi Special Gift Hamper",
@@ -495,7 +495,7 @@
       "Offline - Hyderabad": 0.0,
       "Offline - NCR": 0.0,
       "Offline - Jaipur": 0.0,
-      "Offline - Chandigarh": 0,
+      "Offline - Chandigarh": 0.0,
       "Offline - Pune": 0.0,
       "Offline - Other": 0.0
     },
@@ -516,7 +516,7 @@
       "Offline - Hyderabad": 0.0,
       "Offline - NCR": 0.0,
       "Offline - Jaipur": 0.0,
-      "Offline - Chandigarh": 0,
+      "Offline - Chandigarh": 0.0,
       "Offline - Pune": 0.0,
       "Offline - Other": 0.0
     },
@@ -537,7 +537,7 @@
       "Offline - Hyderabad": 0.0,
       "Offline - NCR": 0.0,
       "Offline - Jaipur": 0.0,
-      "Offline - Chandigarh": 0,
+      "Offline - Chandigarh": 0.0,
       "Offline - Pune": 0.0,
       "Offline - Other": 0.0
     },
@@ -558,7 +558,7 @@
       "Offline - Hyderabad": 0.0,
       "Offline - NCR": 0.0,
       "Offline - Jaipur": 0.0,
-      "Offline - Chandigarh": 0,
+      "Offline - Chandigarh": 0.0,
       "Offline - Pune": 0.0,
       "Offline - Other": 0.0
     },
@@ -579,7 +579,7 @@
       "Offline - Hyderabad": 0.0,
       "Offline - NCR": 0.0,
       "Offline - Jaipur": 0.0,
-      "Offline - Chandigarh": 0,
+      "Offline - Chandigarh": 0.0,
       "Offline - Pune": 0.0,
       "Offline - Other": 0.0
     },
@@ -600,7 +600,7 @@
       "Offline - Hyderabad": 0.0,
       "Offline - NCR": 0.0,
       "Offline - Jaipur": 0.0,
-      "Offline - Chandigarh": 0,
+      "Offline - Chandigarh": 0.0,
       "Offline - Pune": 0.0,
       "Offline - Other": 0.0
     },
@@ -621,41 +621,45 @@
       "Offline - Hyderabad": 0.0,
       "Offline - NCR": 0.0,
       "Offline - Jaipur": 0.0,
-      "Offline - Chandigarh": 0,
+      "Offline - Chandigarh": 0.0,
       "Offline - Pune": 0.0,
       "Offline - Other": 0.0
     }
   },
   "day_total_revenue": {
-    "Overall": 109199.98,
-    "Online": 86977.93000000001,
-    "Online - Chandigarh": 662.6800000000001,
-    "Online - Bengaluru": 22634.09,
-    "Online - Pune": 7820.219999999999,
-    "Online - Hyderabad": 21658.82,
-    "Offline": 22222.050000000003,
-    "Offline - NCR": 2386.1,
-    "Online - NCR": 23038.71,
-    "Online - Other": 1937.86,
-    "Online - Chennai": 8490.310000000001,
-    "Online - Jaipur": 735.24,
-    "Offline - Chennai": 1930.0,
-    "Offline - Bengaluru": 5209.0,
-    "Offline - Pune": 3537.0,
-    "Offline - Hyderabad": 405.0,
-    "Offline - Jaipur": 8609.95,
-    "Offline - Other": 145.0,
-    "Offline - Chandigarh": 0
+    "Overall": 1269434.88,
+    "Online": 589632.0700000001,
+    "Online - Chandigarh": 15700.52,
+    "Online - Bengaluru": 222596.97000000012,
+    "Online - NCR": 102040.45999999999,
+    "Online - Pune": 40546.30999999999,
+    "Offline": 679802.8100000003,
+    "Offline - Bengaluru": 231238.64000000007,
+    "Online - Hyderabad": 109253.70999999996,
+    "Offline - NCR": 123269.38999999998,
+    "Online - Other": 27993.659999999996,
+    "Online - Chennai": 63649.55999999998,
+    "Online - Jaipur": 7850.88,
+    "Offline - Chennai": 108286.63,
+    "Offline - Chandigarh": 19604.92,
+    "Offline - Pune": 32589.56,
+    "Offline - Hyderabad": 102703.86,
+    "Offline - Jaipur": 28266.14,
+    "Offline - Other": 33843.67
   },
   "notes": {
-    "extra_channel_seen": false,
+    "extra_channel_seen": true,
     "unmapped_cities": {
       "Online": [
+        "Coimbatore",
         "Mumbai",
+        "Mysuru",
         "Panvel"
       ],
       "Offline": [
-        "Coimbatore"
+        "Coimbatore",
+        "Mumbai",
+        "Mysuru"
       ]
     }
   }
