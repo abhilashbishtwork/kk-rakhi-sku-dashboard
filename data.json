@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-22 12:28:43 IST",
+  "generated_at_ist": "2026-12-22 20:24:40 IST",
   "date_ist": "2026-12-22",
   "skus": [
     "Rakhi Special Gift Hamper",
@@ -627,28 +627,28 @@
     }
   },
   "day_total_revenue": {
-    "Overall": 244762.33000000005,
-    "Online": 187983.17000000004,
-    "Online - NCR": 42353.020000000004,
-    "Online - Bengaluru": 83008.48000000001,
-    "Online - Chandigarh": 4030.22,
-    "Online - Pune": 9665.04,
-    "Online - Hyderabad": 26720.42,
-    "Offline": 56779.159999999996,
-    "Offline - NCR": 11272.24,
-    "Online - Other": 3870.15,
-    "Online - Chennai": 15231.759999999998,
-    "Online - Jaipur": 3104.08,
-    "Offline - Chennai": 7336.0,
-    "Offline - Bengaluru": 17006.86,
-    "Offline - Pune": 5942.780000000001,
-    "Offline - Hyderabad": 3503.0,
-    "Offline - Chandigarh": 1700.0,
-    "Offline - Jaipur": 7607.38,
-    "Offline - Other": 2410.9
+    "Overall": 1978513.6799999997,
+    "Online": 1043646.9700000001,
+    "Online - NCR": 186187.78999999998,
+    "Online - Chandigarh": 27835.170000000002,
+    "Online - Pune": 64141.64999999998,
+    "Online - Bengaluru": 404169.42000000004,
+    "Offline": 934866.7100000002,
+    "Offline - Bengaluru": 348264.16000000003,
+    "Online - Hyderabad": 179998.23000000004,
+    "Offline - NCR": 151227.49,
+    "Online - Other": 46176.09999999999,
+    "Online - Chennai": 114589.45999999996,
+    "Online - Jaipur": 20549.15,
+    "Offline - Chennai": 144579.31999999998,
+    "Offline - Chandigarh": 27772.69,
+    "Offline - Pune": 43659.899999999994,
+    "Offline - Hyderabad": 142078.88,
+    "Offline - Jaipur": 28583.280000000002,
+    "Offline - Other": 48700.99
   },
   "notes": {
-    "extra_channel_seen": false,
+    "extra_channel_seen": true,
     "unmapped_cities": {
       "Online": [
         "Coimbatore",
@@ -657,6 +657,7 @@
         "Panvel"
       ],
       "Offline": [
+        "Coimbatore",
         "Mumbai",
         "Mysuru"
       ]
