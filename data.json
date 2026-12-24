@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-24 02:44:14 IST",
+  "generated_at_ist": "2026-12-24 07:17:36 IST",
   "date_ist": "2026-12-24",
   "skus": [
     "Rakhi Special Gift Hamper",
@@ -472,7 +472,7 @@
       "Offline - Chennai": 0,
       "Offline - Hyderabad": 0,
       "Offline - NCR": 0,
-      "Offline - Jaipur": 0,
+      "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
       "Offline - Pune": 0.0
     },
@@ -492,7 +492,7 @@
       "Offline - Chennai": 0,
       "Offline - Hyderabad": 0,
       "Offline - NCR": 0,
-      "Offline - Jaipur": 0,
+      "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
       "Offline - Pune": 0.0
     },
@@ -512,7 +512,7 @@
       "Offline - Chennai": 0,
       "Offline - Hyderabad": 0,
       "Offline - NCR": 0,
-      "Offline - Jaipur": 0,
+      "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
       "Offline - Pune": 0.0
     },
@@ -532,7 +532,7 @@
       "Offline - Chennai": 0,
       "Offline - Hyderabad": 0,
       "Offline - NCR": 0,
-      "Offline - Jaipur": 0,
+      "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
       "Offline - Pune": 0.0
     },
@@ -552,7 +552,7 @@
       "Offline - Chennai": 0,
       "Offline - Hyderabad": 0,
       "Offline - NCR": 0,
-      "Offline - Jaipur": 0,
+      "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
       "Offline - Pune": 0.0
     },
@@ -572,7 +572,7 @@
       "Offline - Chennai": 0,
       "Offline - Hyderabad": 0,
       "Offline - NCR": 0,
-      "Offline - Jaipur": 0,
+      "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
       "Offline - Pune": 0.0
     },
@@ -592,29 +592,29 @@
       "Offline - Chennai": 0,
       "Offline - Hyderabad": 0,
       "Offline - NCR": 0,
-      "Offline - Jaipur": 0,
+      "Offline - Jaipur": 0.0,
       "Offline - Chandigarh": 0,
       "Offline - Pune": 0.0
     }
   },
   "day_total_revenue": {
-    "Overall": 54553.19000000001,
-    "Online": 53292.29000000001,
-    "Online - Chandigarh": 1635.58,
-    "Online - Bengaluru": 12349.68,
+    "Overall": 62990.960000000014,
+    "Online": 59125.06000000001,
+    "Online - Bengaluru": 13898.45,
+    "Online - Chandigarh": 1862.42,
     "Online - Pune": 6084.4,
-    "Online - Hyderabad": 19424.4,
-    "Online - NCR": 8293.71,
+    "Online - NCR": 9709.439999999999,
+    "Online - Hyderabad": 22065.83,
     "Online - Chennai": 2757.84,
     "Online - Jaipur": 1336.88,
-    "Offline": 1260.9,
+    "Offline": 3865.9,
     "Offline - Bengaluru": 399.0,
     "Offline - Pune": 861.9,
+    "Offline - Jaipur": 2605.0,
     "Online - Other": 1409.8,
     "Offline - Chennai": 0,
     "Offline - Hyderabad": 0,
     "Offline - NCR": 0,
-    "Offline - Jaipur": 0,
     "Offline - Chandigarh": 0
   },
   "notes": {
